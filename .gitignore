@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.log
+todo-app/node_modules/
+todo-app/dist/
+user-api/node_modules/
